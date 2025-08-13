@@ -1,0 +1,14 @@
+/Users/melida.pina/Desktop/TestApiKeyApp/bin/Debug/net9.0/TestApiKeyApp
+/Users/melida.pina/Desktop/TestApiKeyApp/bin/Debug/net9.0/TestApiKeyApp.deps.json
+/Users/melida.pina/Desktop/TestApiKeyApp/bin/Debug/net9.0/TestApiKeyApp.runtimeconfig.json
+/Users/melida.pina/Desktop/TestApiKeyApp/bin/Debug/net9.0/TestApiKeyApp.dll
+/Users/melida.pina/Desktop/TestApiKeyApp/bin/Debug/net9.0/TestApiKeyApp.pdb
+/Users/melida.pina/Desktop/TestApiKeyApp/obj/Debug/net9.0/TestApiKeyApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/melida.pina/Desktop/TestApiKeyApp/obj/Debug/net9.0/TestApiKeyApp.AssemblyInfoInputs.cache
+/Users/melida.pina/Desktop/TestApiKeyApp/obj/Debug/net9.0/TestApiKeyApp.AssemblyInfo.cs
+/Users/melida.pina/Desktop/TestApiKeyApp/obj/Debug/net9.0/TestApiKeyApp.csproj.CoreCompileInputs.cache
+/Users/melida.pina/Desktop/TestApiKeyApp/obj/Debug/net9.0/TestApiKeyApp.dll
+/Users/melida.pina/Desktop/TestApiKeyApp/obj/Debug/net9.0/refint/TestApiKeyApp.dll
+/Users/melida.pina/Desktop/TestApiKeyApp/obj/Debug/net9.0/TestApiKeyApp.pdb
+/Users/melida.pina/Desktop/TestApiKeyApp/obj/Debug/net9.0/TestApiKeyApp.genruntimeconfig.cache
+/Users/melida.pina/Desktop/TestApiKeyApp/obj/Debug/net9.0/ref/TestApiKeyApp.dll
